@@ -10,7 +10,7 @@
 
 import * as GFX from 'madness-engine/gfx';
 import { createStage } from 'madness-engine/stage';
-import { paintRoom } from 'madness-engine/textures/rooms/studio';
+import { paintRoom } from 'madness-classics/textures/rooms/studio';
 import { defineView } from 'madness-engine/view';
 import { createBookcase, stockBooks } from 'madness-engine/props/bookcase';
 import { createBook } from 'madness-engine/props/book';
